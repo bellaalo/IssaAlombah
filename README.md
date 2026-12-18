@@ -2,7 +2,7 @@
 
 **Senior Identity and Access Management (IAM) Architect | CyberArk | SailPoint | Microsoft Entra ID | Okta | Zero Trust**
 
-Senior Zero Trust Architect  and Identity Pillar subject-matter expert. I work with Okta, Microsoft Entra ID, CyberArk, and Amazon Cognito, with experience on AWS, Terraform, Jenkins CI/CD, and Docker. Based in Arizona. 
+Senior Zero Trust Architect and Identity Pillar subject-matter expert. I work with Okta, Microsoft Entra ID, CyberArk, and Amazon Cognito, with experience on AWS, Terraform, Jenkins CI/CD, and Docker. Based in Arizona. 
 
 <!--
 PLACEHOLDER — LinkedIn URL
