@@ -1,6 +1,6 @@
 # Issa Alombah
 
-**Senior Identity & Access Management / Zero Trust Engineer**
+**Senior Identity and Access Management (IAM) Architect | CyberArk | SailPoint | Microsoft Entra ID | Okta | Zero Trust**
 
 Senior Zero Trust engineer and Identity Pillar subject-matter expert. I work with Okta, Microsoft Entra ID, CyberArk, and Amazon Cognito, with experience on AWS, Terraform, Jenkins CI/CD, and Docker. Based in Arizona. 
 
