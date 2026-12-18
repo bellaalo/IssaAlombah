@@ -2,7 +2,7 @@
 
 **Senior Identity & Access Management / Zero Trust Engineer**
 
-Senior Zero Trust engineer and Identity Pillar subject-matter expert with the Social Security Administration (SSA). I work with Okta, Microsoft Entra ID, CyberArk, and Amazon Cognito, with experience on AWS, Terraform, Jenkins CI/CD, and Docker. Based in Arizona. CTO of Floggats LLC (government contracting).
+Senior Zero Trust engineer and Identity Pillar subject-matter expert. I work with Okta, Microsoft Entra ID, CyberArk, and Amazon Cognito, with experience on AWS, Terraform, Jenkins CI/CD, and Docker. Based in Arizona. 
 
 <!--
 PLACEHOLDER — LinkedIn URL
